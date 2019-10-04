@@ -16,7 +16,7 @@ On your Android system, start Androwish.
 1. Click OK.
 1. Androwish will close having run a program
 
-# Rum
+# Run
 
 1. Start Androwish
 1. cd ~
