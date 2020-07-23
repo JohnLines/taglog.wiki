@@ -2,13 +2,13 @@
 
 Where does the time go ?
 What are my priority jobs for today ?
-How can I spend less time on routine adminstrative tasks ?
+How can I spend less time on routine administrative tasks ?
 
 Taglog is written to answer these questions. 
 
 ## What is taglog?
 
-The current version is 0.2.5
+The current version is 0.2.7
 
 Taglog provides an electronic workbook, combining logging of time to projects
 with keeping a detailed diary of what you actually do. Individual work
